@@ -1,0 +1,1 @@
+A smart Dating (match-making) platform that leverages advanced algorithms and efficient data structures to help users create meaningful connections. Designed for scalability and real-time interaction, this project blends technical excellence with practical usability.
